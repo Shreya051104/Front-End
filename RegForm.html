@@ -1,0 +1,73 @@
+<html>
+    <head>
+        <title>Student Registration Form</title>
+        <style>
+            h1{text-align: center;}
+            form{
+                border:2px solid black;
+                width:auto;
+                padding: 20px;
+                height: auto;
+                margin:auto;
+                background-color: rgb(187, 250, 229);
+                border-radius: 20px;
+                box-shadow: 4px 8px 10px  rgba(0,0,0,0.75);
+            }
+            #b1:hover{
+                background-color: rgb(0, 0, 0);
+                color:white;
+            }
+            #b2:hover{
+                background-color: rgb(0, 0, 0);
+                color:white;
+            }
+            #b3:hover{
+                background-color: rgb(0, 0, 0);
+                color:white;
+            }   
+            input{
+                border:none;
+            }
+
+
+            *{
+                margin: 0px;        }
+                
+
+    </style>
+    <body style="padding: 20px;">
+        <form action="submit_registration.php" method="post">
+            <h1>Student Registration Form</h1>
+             <label for="id">Reg id:</label><br>
+            <input type="number" id="id" name="id" required placeholder="Enter Registration ID"><br><br>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required placeholder="Enter Name"><br><br>
+            <label for="Course">Course:</label><br>
+            <input type="text" id="Course" name="Course" required placeholder="Enter Course"    ><br><br>
+            <label for="Department">Department:</label><br>
+            <input type="text" id="Department" name="Department" required placeholder="Enter Department"><br><br>
+            <label for="phone">Phone No.:</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required placeholder="Enter Phone Number"><br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required placeholder="Enter Email"><br><br>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required placeholder="Enter Password"><br><br>  
+            <label for="gender">Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male" required><br>
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female" required><br>
+            <label for="female">Female</label><br>
+            <input type="radio" id="Other" name="gender" value="Other" required><br>
+            <label for="Other">Other</label><br><br>
+             <label for="dob">DOB:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="50" required placeholder="Enter Address"></textarea><br><br>
+            <label for="resume">Resume:</label><br>
+            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required><br><br>
+            <input type="submit" value="Register" id="b1"><br><br>
+            <input type="reset" value="Reset" id="b2"><br><br>
+            <input type="button" value="Back" onclick="window.location.href='index.html'" id="b3">  <br><br> 
+        </form>
+    </body>
+    </html>
