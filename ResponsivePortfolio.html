@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{text-align:center;font-family:Arial}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{background:lightblue;padding:20px;transition:.3s;animation:show 1s}
+.card:hover{transform:scale(1.1)}
+input,button{width:200px;margin:5px;padding:5px}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<h1>My Portfolio</h1>
+
+<h2>Projects</h2>
+<div class="grid">
+<div class="card">Project 1</div>
+<div class="card">Project 2</div>
+<div class="card">Project 3</div>
+</div>
+
+<h2>Skills</h2>
+<p>HTML | CSS | JavaScript</p>
+
+<h2>Contact</h2>
+<form>
+<input type="text" placeholder="Name"><br>
+<input type="email" placeholder="Email"><br>
+<button>Send</button>
+</form>
+
+</body>
+</html>

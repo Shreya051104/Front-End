@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      padding: 2rem;
+    }
+    .expense-card {
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2 class="text-center mb-4">💸 Personal Expense Tracker</h2>
+    <form id="expense-form" class="row g-3 mb-4">
+      <div class="col-md-3">
+        <input type="date" class="form-control" id="date" required />
+      </div>
+      <div class="col-md-3">
+        <input
+          type="text"
+          class="form-control"
+          id="category"
+          placeholder="Category"
+          required
+        />
+      </div>
+      <div class="col-md-3">
+        <input
+          type="number"
+          class="form-control"
+          id="amount"
+          placeholder="Amount"
+          required
+        />
+      </div>
+      <div class="col-md-3">
+        <button type="submit" class="btn btn-primary w-100">Add Expense</button>
+      </div>
+    </form>
+
+    <h5>Total Expense: ₹<span id="total-expense">0</span></h5>
+
+    <div id="expense-list"></div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script>
+    let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
+
+    function updateTotal() {
+      const total = expenses.reduce((sum, exp) => sum + parseFloat(exp.amount), 0);
+      $("#total-expense").text(total.toFixed(2));
+    }
+
+    function saveExpenses() {
+      localStorage.setItem("expenses", JSON.stringify(expenses));
+    }
+
+    function renderExpenses() {
+      $("#expense-list").empty();
+      expenses.forEach((exp, index) => {
+        $("#expense-list").append(`
+          <div class="card expense-card">
+            <div class="card-body d-flex justify-content-between align-items-center">
+              <div>
+                <strong>${exp.date}</strong> | ${exp.category} | ₹${exp.amount}
+              </div>
+              <button class="btn btn-danger btn-sm" onclick="deleteExpense(${index})">Delete</button>
+            </div>
+          </div>
+        `);
+      });
+      updateTotal();
+    }
+
+    function deleteExpense(index) {
+      expenses.splice(index, 1);
+      saveExpenses();
+      renderExpenses();
+    }
+
+    $("#expense-form").submit(function (e) {
+      e.preventDefault();
+      const date = $("#date").val();
+      const category = $("#category").val();
+      const amount = $("#amount").val();
+
+      expenses.push({ date, category, amount });
+      saveExpenses();
+      renderExpenses();
+
+      this.reset();
+    });
+
+    $(document).ready(function () {
+      renderExpenses();
+    });
+  </script>
+</body>
+</html>

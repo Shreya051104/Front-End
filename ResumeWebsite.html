@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreya Tripathi - Portfolio & Resume</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 25px;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        header p.title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 0.95krem;
+            color: #475569;
+        }
+
+        .contact-info a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        p, li {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        /* Grid Layouts for Skills & Education */
+        .skills-grid, .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #1e293b;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.85rem;
+            color: #94a3b8;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header & Profile -->
+        <header>
+            <h1>Shreya Tripathi</h1>
+            <p class="title">Aspiring Software Developer | MCA Student</p>
+            <div class="contact-info">
+                <span>📍 Varanasi, U.P.</span>
+                <span>📞 +91-9119731059</span>
+                <span>📧 <a href="mailto:shreyatripathi051104@gmail.com">shreyatripathi051104@gmail.com</a></span>
+                <span>🔗 <a href="https://www.linkedin.com/in/shreya-tripathi-570468358" target="_blank">LinkedIn Profile</a></span>
+            </div>
+        </header>
+
+        <!-- About Me Section -->
+        <section>
+            <h2>About Me</h2>
+            <p>Aspiring Software Developer with a strong foundation in computer applications and a passion for technology. Seeking an internship or entry-level position to apply technical skills in software development and contribute to innovative projects.</p>
+        </section>
+
+        <!-- Technical & Soft Skills Section -->
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="card">
+                    <h3>Programming & Web</h3>
+                    <p><strong>Languages:</strong> Java, Python, JavaScript, C, C++</p>
+                    <p><strong>Web Tech:</strong> HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="card">
+                    <h3>Databases & Tools</h3>
+                    <p><strong>Databases:</strong> SQL, MongoDB</p>
+                    <p><strong>Tools:</strong> Git, Visual Studio Code</p>
+                </div>
+                <div class="card">
+                    <h3>Soft Skills</h3>
+                    <p>Problem-solving, Teamwork, Effective Communication, Leadership (NCC Cadet)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section>
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="card">
+                    <h3>Non-Profit Web Application</h3>
+                    <p>Developed a web application to streamline volunteer management, increasing overall organizational efficiency by 30%[cite: 2].</p>
+                    <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, MongoDB[cite: 2]</p>
+                </div>
+                <div class="card">
+                    <h3>Data Analysis Project</h3>
+                    <p>Analyzed sales datasets to identify market trends and present actionable business insights[cite: 2].</p>
+                    <p><strong>Tools Used:</strong> Java, HTML, CSS[cite: 2]</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section>
+            <h2>Educational Background</h2>
+            <ul>
+                <li><strong>Master of Computer Applications (MCA)</strong> - Alliance University (Current)[cite: 2]</li>
+                <li><strong>Bachelor of Computer Applications (BCA)</strong> - DIT University (2023–2026)[cite: 2]</li>
+                <li><strong>Higher Secondary School (PCM)</strong> - MG Convent School (2022–2023)[cite: 2]</li>
+                <li><strong>Secondary School Education</strong> - DALIMSS Sunbeam School (2020–2021)[cite: 2]</li>
+            </ul>
+        </section>
+
+        <!-- Experience & Activities Section -->
+        <section>
+            <h2>Experience & Leadership</h2>
+            <ul>
+                <li><strong>NCC Senior Cadet 'C' Certificate Holder:</strong> Participated in leadership activities, organized community service events, and built strong discipline, time management, and teamwork skills[cite: 2].</li>
+                <li><strong>Volunteer:</strong> Worked with local non-profit organizations to deliver customized web interface solutions[cite: 2].</li>
+            </ul>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Shreya Tripathi. Built as an MCA Mini-Project.</p>
+        </footer>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Interactive Student Result Dashboard</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+        <style>
+h1{
+    background:#003366;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+body{
+    margin:0;
+    padding:0;
+    background-image:url(./Data\ Science.jpeg)
+    
+}
+form{
+    border: 1px solid black;
+    width:450px;
+    margin-left: 400px;
+    height: 500px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+.form-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+label{
+    display:block;
+    margin
+
+}
+
+        </style>
+    </head>
+    <body>
+        <!---HTML-->
+        <h1>Student Result</h1>
+      <form>
+                <h2>Student Details</h2>
+            <label>Student Name:</label>
+            <input type="text" name="n1" id="i1"><br><br>
+            <label>Student Reg:</label>
+            <input type="number" name="n2" id="i2"><br><br>
+            <label>HTML Marks:</label>
+            <input type="number" name="n3" id="i3"><br><br>
+            <label>CSS Marks:</label>
+            <input type="number" name="n4" id="i4"><br><br>
+            <label>JS Marks:</label>
+            <input type="number" name="n5" id="i5"><br><br>
+            <button type="button" onclick="Check()">Result</button>
+        </div>
+            <p id="para"></p>
+            </div>
+</div>
+        </form>
+        <!--JS-->
+        <script>
+            function Check(){
+                let n1 = document.getElementById("i1").value;
+                let n2 = document.getElementById("i2").value;
+                let n3 = Number(document.getElementById("i3").value);
+                let n4 = Number(document.getElementById("i4").value);
+                let n5 = Number(document.getElementById("i5").value);
+
+                let total = n3 + n4 + n5;
+                let avg = total / 3;
+                let percentage = (total / 300) * 100;
+                let grade;
+
+                if (avg >= 80) {
+                    grade = "A";
+                } else if (avg >= 60) {
+                    grade = "B";
+                } else if (avg >= 50) {
+                    grade = "C";
+                } else if (avg >= 40) {
+                    grade = "D";
+                } else {
+                    grade = "F";
+                }
+
+                let status;
+                if (avg >= 40) {
+                    status = "Pass";
+                } else {
+                    status = "Fail";
+                }
+                document.getElementById("para").innerHTML = "<h1>Student Details</h1><br>" +
+                    "Student Name: " + n1 + "<br>" +
+                    "Student Reg: " + n2 + "<br>" +
+                    "HTML Marks: " + n3 + "<br>" +
+                    "CSS Marks: " + n4 + "<br>" +
+                    "JS Marks: " + n5 + "<br>" +
+                    "Total: " + total + "<br>" +
+                    "Average: " + avg + "<br>" +
+                    "Percentage: " + percentage + "%<br>" +
+                    "Grade: " + grade + "<br>" +
+                    "Status: " + status + "<br>";
+            }
+        </script>
+    </body>
+</html>
