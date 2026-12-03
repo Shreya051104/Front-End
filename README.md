@@ -1,25 +1,58 @@
-# Front-End Development Projects
+# Front-End Practice Projects
 
-This repository contains a collection of HTML practice projects focused on replicating popular web interfaces and building personal branding pages.
+A collection of beginner-friendly frontend exercises and small web pages built while learning HTML, CSS, JavaScript, responsive layouts, and common interface patterns.
 
-## 📂 Project Files
+## What you'll find
 
-| File Name | Description |
-| :--- | :--- |
-| `Facebook.html` | Facebook login page clone |
-| `Insta.html` | Instagram login page clone |
-| `Snap.html` | Snapchat login page clone |
-| `RegForm.html` | User registration form with validation |
-| `MyPortfolio.html` | Personal portfolio website |
-| `Resume.html` | Digital resume/CV layout |
-| `Semantic Dep Website1.html` | Website demonstrating semantic HTML5 best practices |
+The repository includes standalone HTML exercises such as:
 
-## 🛠️ Technologies Used
-- **HTML5** (Semantic and Structural)
-- **CSS** (Likely embedded or linked for styling, though not listed in the file view)
+- **Interface recreations:** Facebook, Instagram, and Snapchat-inspired page layouts.
+- **Forms and pages:** registration form, student result page, resume page, and portfolio layouts.
+- **Layout practice:** CSS Grid, responsive web design, semantic HTML, transitions, and profile cards.
+- **Small interactions:** to-do list and personal expense tracker exercises.
+- **JavaScript practice:** introductory JavaScript files and examples.
 
-## 🚀 Usage
-To view these pages, simply download the repository and open the specific `.html` files in any web browser.
+> These are learning exercises and interface practice projects. Brand-inspired pages are not affiliated with or endorsed by the respective companies.
 
-## 📝 Notes
-The `Semantic Dep Website1.html` file specifically focuses on proper document structure using semantic tags to enhance accessibility and code readability.
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Run locally
+
+No build tools or package installation are required for the standalone HTML exercises.
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Shreya051104/Front-End.git
+   ```
+2. Open the cloned folder.
+3. Open any `.html` file in a modern web browser.
+
+For the best experience, use a local development server when an exercise loads local assets or scripts.
+
+## Suggested learning path
+
+1. Start with the basic HTML and semantic-markup examples.
+2. Explore forms and page structure.
+3. Practice Grid, responsive layouts, and transitions.
+4. Review the JavaScript exercises.
+5. Extend an exercise with accessibility improvements, validation, and mobile-friendly styling.
+
+## Repository structure
+
+Each exercise is kept as a separate file in the repository root. Open the file you want to explore directly; there is no single application entry point.
+
+## Author
+
+**Shreya Tripathi**
+
+- GitHub: [@Shreya051104](https://github.com/Shreya051104)
+- LinkedIn: [Shreya Tripathi](https://www.linkedin.com/in/shreya-tripathi-570468358)
+- Portfolio: [shreya-tripathi.vercel.app](https://shreya-tripathi.vercel.app)
+
+---
+
+This repository is maintained for learning, experimentation, and portfolio documentation.
